@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wheel of Money</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>Wheel of Money</h1>
+      <p class="sub">You get 3 tries. Your prize is the highest of your 3 spins.</p>
+    </header>
+
+    <section class="stats" aria-live="polite">
+      <div class="stat"><span class="label">Tries used</span><strong id="statSpins">0 / 3</strong></div>
+      <div class="stat"><span class="label">Latest prize</span><strong id="statLatest">—</strong></div>
+      <div class="stat"><span class="label">Best so far</span><strong id="statBest">—</strong></div>
+    </section>
+
+    <section class="wheel-area">
+      <div class="stage">
+        <div class="pointer"></div>
+        <div class="wheel" id="wheel"></div>
+        <div class="hub"></div>
+      </div>
+      <button type="button" id="spinBtn" class="btn">Spin</button>
+      <button type="button" id="resetBtn" class="btn alt" hidden>Play again</button>
+      <div id="message" class="message" aria-live="polite">Ready to spin</div>
+    </section>
+
+    <section class="tries" id="tries" aria-label="Results of each try"></section>
+
+    <p class="note">Your final prize is the highest amount you land on across your 3 tries.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
